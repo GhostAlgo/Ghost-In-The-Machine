@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-04 15:51:24 UTC",
+  "last_updated": "2026-12-04 15:57:00 UTC",
   "stats": {
-    "total_scans": 166694,
-    "total_signals": 1204,
+    "total_scans": 166695,
+    "total_signals": 1205,
     "total_trades": 0,
     "wins": 0,
     "losses": 0,
@@ -28,6 +28,20 @@
     }
   },
   "recent_signals": [
+    {
+      "id": 1205,
+      "timestamp": "2026-12-04 15:56:59 UTC",
+      "symbol": "XAUUSD",
+      "direction": "BEARISH",
+      "sweep_type": null,
+      "sweep_level": null,
+      "mss_level": null,
+      "entry_zone_low": null,
+      "entry_zone_high": null,
+      "sl": 3665.925,
+      "tp": 3630.72,
+      "zones_count": null
+    },
     {
       "id": 1204,
       "timestamp": "2026-12-04 15:51:22 UTC",
@@ -712,20 +726,6 @@
       "entry_zone_high": null,
       "sl": 1.09644,
       "tp": 1.09048,
-      "zones_count": null
-    },
-    {
-      "id": 1155,
-      "timestamp": "2026-11-25 02:41:27 UTC",
-      "symbol": "AUDUSD",
-      "direction": "BULLISH",
-      "sweep_type": null,
-      "sweep_level": null,
-      "mss_level": null,
-      "entry_zone_low": null,
-      "entry_zone_high": null,
-      "sl": 0.66426,
-      "tp": 0.66648,
       "zones_count": null
     }
   ],
